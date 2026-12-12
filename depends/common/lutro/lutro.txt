@@ -1,1 +1,1 @@
-lutro https://github.com/libretro/libretro-lutro/archive/6224157a615b18507bc0b117a3398c7a324cd3e5.tar.gz
+lutro https://github.com/libretro/libretro-lutro/archive/7784e02033bf9d786ba55ea1fd33cb0c06fc66b4.tar.gz
